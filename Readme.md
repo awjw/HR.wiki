@@ -4,7 +4,7 @@
 
 **Java开发工程师（12名）**
 工作职责：
-负责业务系统的设计和开发实现
+<p>负责业务系统的设计和开发实现</p>
 任职要求：
 1、至少2年以上JAVA WEB开发工作经验，具备扎实的JAVA语言基础；
 2、熟练使用基于J2EE的相关开源技术以及框架（如Springmvc、mybatis、velocity等），了解Web前端开发，如HTML、JavaScript、CSS等，了解jQuery等常见JS开发框架
